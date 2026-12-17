@@ -1,0 +1,6 @@
+{
+  "name": "Fededioro",
+  "description": "Fededioro — Fine jewellery, engagement rings, and natural & lab-grown diamonds in Izegem, Belgium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

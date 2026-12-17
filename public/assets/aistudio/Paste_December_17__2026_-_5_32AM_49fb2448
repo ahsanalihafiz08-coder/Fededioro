@@ -1,0 +1,1577 @@
+
+MASTER BUILD PROMPT — LUXURY FINE JEWELLERY & DIAMOND E-COMMERCE WEBSITE
+
+PLATFORM: GOOGLE AI STUDIO BUILD
+BRAND: RichieGold&Diamonds
+
+ROLE & DELIVERY
+
+Act as a senior luxury e-commerce website designer, UI/UX architect, and expert frontend developer.
+
+Build a complete, premium, fully responsive luxury fine jewellery and diamond e-commerce website for RichieGold&Diamonds.
+
+This must be a complete working e-commerce frontend, not just a static landing page or visual prototype.
+
+The website must look like an international luxury jewellery brand, with elegant typography, premium jewellery photography, sophisticated layouts, smooth interactions, and professional product presentation.
+
+The website must work perfectly on:
+- Android mobile phones
+- iPhones
+- Tablets
+- Laptops
+- Desktop computers
+
+The most important requirement is exact layout consistency. Do not change the specified grid columns, button proportions, card dimensions, mobile layouts, or section sequence.
+
+==================================================
+BUSINESS DETAILS
+==================================================
+
+Brand Name: RichieGold&Diamonds
+
+Business Category: Luxury Jewellery Store
+
+Address:
+Old Baladiya Street 3a, Sector,
+Dubai, United Arab Emirates.
+
+Phone / WhatsApp:
++971 50 109 3943
+
+Primary Language: English
+
+Default Currency: AED
+
+Optional information to configure later:
+- Product photographs and videos
+- Google Maps URL
+- Instagram URL
+- Facebook URL
+- Business email
+- Opening hours
+- Verified certification information
+- Payment gateway
+
+Never invent business email addresses, social media URLs, opening hours, certification partnerships, customer reviews, or live payment integrations.
+
+==================================================
+1. STRICT DESIGN SYSTEM
+==================================================
+
+COLOR PALETTE:
+
+Primary Background:
+Warm Ivory #F8F5EF
+
+Secondary Background:
+Soft Sand #EAE2D6
+
+Card Background:
+#F3EDE2
+
+Primary Text:
+Deep Espresso #2C221E
+
+Secondary Dark:
+#382B25
+
+Accent:
+Champagne Gold #C6A46A
+
+WhatsApp:
+Recognizable WhatsApp Green.
+
+IMPORTANT:
+Do not use black, blue, neon, or unrelated accent colors.
+
+TYPOGRAPHY:
+
+Headings:
+Cormorant Garamond or Playfair Display.
+
+Body Text:
+Inter or DM Sans.
+
+Buttons:
+Inter or DM Sans.
+
+Use elegant serif typography for headings and refined sans-serif typography for all body text, product information, buttons, navigation, and labels.
+
+DESIGN STYLE:
+
+- Luxury editorial jewellery aesthetic.
+- Premium product photography.
+- Sophisticated spacing.
+- Elegant borders.
+- Subtle champagne gold details.
+- Beautiful rounded image cards.
+- Minimal and refined animations.
+- Consistent alignment.
+- Professional e-commerce appearance.
+
+==================================================
+2. STRICT BUTTON SIZE AND SHAPE RULES
+==================================================
+
+THIS SECTION IS EXTREMELY IMPORTANT.
+
+Never generate oversized buttons.
+
+Standard buttons must have:
+
+- Height: 44px to 48px.
+- Font size: 11px to 13px.
+- Text: Uppercase.
+- Letter spacing: Approximately 1px.
+- Horizontal padding: 20px to 24px.
+- Border radius: 9999px or subtle rounded-lg.
+- Width: Fit-content by default.
+
+Primary buttons:
+Deep Espresso background with ivory text.
+
+Secondary buttons:
+Transparent or ivory background with espresso border.
+
+Special WhatsApp buttons:
+Green background with white icon/text.
+
+IMPORTANT MOBILE RULES:
+
+- Never make ordinary CTA buttons enormous.
+- Never stretch every button to full width.
+- Never allow buttons to overlap.
+- Never distort circular icon buttons.
+- Never allow button text to wrap awkwardly.
+- Keep all button dimensions consistent.
+- Maintain appropriate spacing between buttons.
+
+EXCEPTION:
+
+The bespoke enquiry form submit button may use full width, but must still maintain a compact 44px–48px height.
+
+==================================================
+3. EXACT RESPONSIVE GRID RULES
+==================================================
+
+Use explicit CSS Grid definitions.
+
+Mobile breakpoint:
+Up to 767px.
+
+Desktop breakpoint:
+768px and above.
+
+Never use auto-fit or auto-fill where it could change the required column count.
+
+Use:
+
+Mobile category cards:
+grid-template-columns: repeat(2, minmax(0, 1fr));
+
+Desktop category cards:
+grid-template-columns: repeat(4, minmax(0, 1fr));
+
+Mobile product cards:
+grid-template-columns: repeat(2, minmax(0, 1fr));
+
+Desktop product cards:
+grid-template-columns: repeat(3, minmax(0, 1fr));
+
+Mobile article cards:
+grid-template-columns: repeat(2, minmax(0, 1fr));
+
+Desktop article cards:
+grid-template-columns: repeat(3, minmax(0, 1fr));
+
+Mobile style finder:
+grid-template-columns: repeat(4, minmax(0, 1fr));
+
+Desktop style finder:
+grid-template-columns: repeat(7, minmax(0, 1fr));
+
+Mobile diamond shapes:
+grid-template-columns: repeat(4, minmax(0, 1fr));
+
+Desktop diamond shapes:
+grid-template-columns: repeat(9, minmax(0, 1fr));
+
+Mobile bespoke steps:
+grid-template-columns: repeat(1, minmax(0, 1fr));
+
+Desktop bespoke steps:
+grid-template-columns: repeat(2, minmax(0, 1fr));
+
+IMPORTANT:
+Do not change these numbers under any circumstances.
+
+Use box-sizing: border-box.
+Use min-width: 0 on grid children.
+Prevent horizontal overflow.
+Maintain equal card proportions.
+Do not stretch cards to fill unexpected spaces.
+
+==================================================
+4. STRICT 17-SECTION WEBSITE SEQUENCE
+==================================================
+
+Build all sections in the following exact top-to-bottom order.
+
+Do not remove, rearrange, merge, or duplicate sections.
+
+--------------------------------------------------
+SECTION 01 — ANNOUNCEMENT BAR
+--------------------------------------------------
+
+Create a slim announcement bar at the very top.
+
+Background:
+Deep Espresso #2C221E.
+
+Text:
+"Complimentary insured delivery across the UAE on eligible orders."
+
+Requirements:
+- Small elegant text.
+- Center aligned.
+- Compact height.
+- Ivory text.
+- Responsive on mobile.
+- Never oversized.
+
+--------------------------------------------------
+SECTION 02 — STICKY HEADER / NAVBAR
+--------------------------------------------------
+
+Create a premium sticky navigation header.
+
+DESKTOP:
+
+Left:
+RichieGold&Diamonds logo.
+
+Center:
+- Home
+- Engagement Rings
+- Jewellery
+- Diamonds
+- Collections
+- Bespoke
+- Our Story
+
+Right:
+- Search icon
+- Wishlist icon
+- Shopping Bag icon
+
+MOBILE:
+
+Left:
+Hamburger menu.
+
+Center:
+Centered serif brand logo.
+
+Right:
+- Search
+- Wishlist
+- Shopping Bag
+
+IMPORTANT:
+Keep everything on one horizontal line.
+
+Never allow the logo to overlap the icons.
+
+Create a slide-out navigation drawer.
+
+The drawer must contain expandable categories and subcategories.
+
+All navigation links must work.
+
+The header must remain sticky while scrolling.
+
+--------------------------------------------------
+SECTION 03 — HERO SECTION
+--------------------------------------------------
+
+Create a premium editorial jewellery hero.
+
+DESKTOP LAYOUT:
+
+Two-column layout.
+
+LEFT:
+- Small eyebrow text: DUBAI • FINE JEWELLERY
+- Large elegant serif headline.
+- Short premium description.
+- Two side-by-side compact pill buttons.
+
+RIGHT:
+Large luxury jewellery campaign photograph.
+
+MOBILE LAYOUT:
+
+First:
+Rounded campaign image card.
+
+Image aspect ratio:
+16:10.
+
+Border radius:
+Rounded-2xl.
+
+Below image:
+- Eyebrow text.
+- Serif headline.
+- Short description.
+- Two compact stacked pill buttons.
+
+BUTTONS:
+
+Primary:
+FIND MY JEWELLERY
+
+Secondary:
+EXPLORE COLLECTIONS
+
+Never make the buttons oversized or excessively wide.
+
+Hero imagery must be beautifully cropped without stretching.
+
+--------------------------------------------------
+SECTION 04 — SOCIAL PROOF / TRUST STRIP
+--------------------------------------------------
+
+Place directly below the hero.
+
+Create a refined trust strip with:
+
+- Five-star decorative artwork.
+- Elegant trust statement.
+- Premium shopping experience messaging.
+
+Do not invent review counts, verified ratings, or customer testimonials.
+
+If actual verified review data is not configured, use:
+
+"A considered experience, from discovery to delivery."
+
+Keep the section slim and elegant.
+
+--------------------------------------------------
+SECTION 05 — INTERACTIVE ENGAGEMENT RING / STYLE FINDER
+--------------------------------------------------
+
+Heading:
+
+"Find Your Perfect Engagement Ring"
+
+Add centered toggle:
+
+NATURAL | LAB GROWN
+
+Active:
+Dark Espresso pill.
+
+Inactive:
+Light Sand pill.
+
+Create seven setting cards:
+
+1. Solitaire
+2. Halo
+3. Side Stone
+4. Trilogy
+5. Under Halo
+6. Toi-et-Moi
+7. Gemstone
+
+Each card must contain:
+- Minimal line-art ring icon.
+- Setting name.
+- Compact square tile.
+
+MOBILE:
+
+Exactly 4 cards in first row.
+
+Exactly 3 centered cards in second row.
+
+Use grid-cols-4.
+
+DESKTOP:
+
+All 7 cards in one horizontal row.
+
+Use grid-cols-7.
+
+INTERACTION:
+
+Clicking a setting card must open the collection page with:
+
+- Selected setting filter.
+- Correct matching products.
+- Selected Natural/Lab Grown option.
+- Visible active filter chip.
+
+Do not merely highlight the selected card.
+
+--------------------------------------------------
+SECTION 06 — SHOP BY CATEGORY
+--------------------------------------------------
+
+Heading:
+
+"Shop by Category"
+
+Centered toggle:
+
+NATURAL | LAB GROWN
+
+Create four premium image cards:
+
+1. Rings
+2. Pendants
+3. Earrings
+4. Bracelets
+
+Each card must contain:
+
+- Product category photograph.
+- Category title.
+- Short description.
+
+MOBILE:
+
+Exactly 2 columns.
+
+2x2 grid.
+
+Use grid-cols-2.
+
+DESKTOP:
+
+Exactly 4 columns.
+
+Use grid-cols-4.
+
+IMPORTANT:
+Never display one giant category card per row on mobile.
+
+INTERACTION:
+
+Clicking a category must open its corresponding collection page with the category filter active.
+
+--------------------------------------------------
+SECTION 07 — DIAMOND SHAPE / CUT SELECTOR
+--------------------------------------------------
+
+Heading:
+
+"Every Shape Has Its Own Story"
+
+Centered toggle:
+
+NATURAL | LAB GROWN
+
+Create 9 diamond shape tiles:
+
+1. Round
+2. Oval
+3. Emerald
+4. Pear
+5. Radiant
+6. Princess
+7. Marquise
+8. Heart
+9. Cushion
+
+Each tile must contain a crisp geometric diamond line-art icon.
+
+MOBILE:
+
+First row:
+4 tiles.
+
+Second row:
+4 tiles.
+
+Third row:
+1 centered tile.
+
+Use grid-cols-4.
+
+DESKTOP:
+
+All 9 tiles in one horizontal row.
+
+Use grid-cols-9.
+
+INTERACTION:
+
+Clicking any shape must open the collection page with the selected diamond shape filter active.
+
+--------------------------------------------------
+SECTION 08 — READY-TO-SHIP HIGHLIGHT BANNER
+--------------------------------------------------
+
+Create a premium dark espresso campaign card.
+
+Background:
+#2C221E.
+
+Border radius:
+Rounded-2xl.
+
+Eyebrow:
+
+"READY TO SHIP SELECTION"
+
+Headline:
+
+"Beautifully Chosen. Ready to Ship."
+
+Short supporting description.
+
+Three assurance points:
+
+- INSURED DELIVERY
+- SECURE PACKAGING
+- CERTIFICATION DETAILS WHERE APPLICABLE
+
+CTA:
+
+"SHOP READY TO SHIP →"
+
+Button:
+Compact white pill.
+
+Clicking must open the Ready-to-Ship collection.
+
+Do not claim unverified certification or inventory availability.
+
+--------------------------------------------------
+SECTION 09 — CURATED READY-TO-SHIP SELECTION
+--------------------------------------------------
+
+Heading:
+
+"Curated Ready-to-Ship Selection"
+
+Right-side action:
+
+VIEW ALL
+
+Create 6 premium jewellery product cards.
+
+PRODUCT CARD STRUCTURE:
+
+TOP IMAGE:
+
+- Product image.
+- READY TO SHIP pill badge at top-left when applicable.
+- Circular wishlist heart at top-right.
+
+MIDDLE:
+
+Metadata example:
+
+NATURAL • EMERALD • 1.2 CT
+
+Product title.
+
+BOTTOM:
+
+Left:
+Product price, e.g. AED 16,800.
+
+Right:
+Underlined QUICK VIEW link.
+
+MOBILE:
+
+Exactly 2 product cards per row.
+
+grid-cols-2.
+
+DESKTOP:
+
+Exactly 3 product cards per row.
+
+grid-cols-3.
+
+Use 6 cards, creating 2 desktop rows.
+
+INTERACTIONS:
+
+Click product image/title:
+Open full product detail page.
+
+Click QUICK VIEW:
+Open quick-view modal only.
+
+Click heart:
+Add/remove product from wishlist.
+
+VIEW ALL:
+Open complete catalog.
+
+Maintain equal card dimensions and consistent image ratios.
+
+--------------------------------------------------
+SECTION 10 — BRAND STORY / CRAFTSMANSHIP
+--------------------------------------------------
+
+Heading:
+
+"The Art of Timeless Jewellery"
+
+DESKTOP:
+
+Two-column layout.
+
+LEFT:
+- Heading.
+- Elegant brand story.
+- Supporting text.
+- Outline pill CTA.
+
+RIGHT:
+Craftsmanship photograph.
+
+MOBILE:
+
+Image first.
+
+Text below.
+
+CTA:
+
+"DISCOVER OUR STORY →"
+
+Use a rounded image.
+
+Do not invent the company's history, workshop location, or years of experience.
+
+--------------------------------------------------
+SECTION 11 — FULL CATALOG SHOWCASE
+--------------------------------------------------
+
+Heading:
+
+"Pieces to Treasure Forever"
+
+CTA:
+
+"EXPLORE FULL CATALOG"
+
+Display at least 6 product cards.
+
+Use the same product card design as Section 09.
+
+MOBILE:
+
+Exactly 2 columns.
+
+grid-cols-2.
+
+DESKTOP:
+
+Exactly 3 columns.
+
+grid-cols-3.
+
+Every card must have:
+- Product photograph.
+- Product name.
+- Metadata.
+- Price.
+- Wishlist heart.
+- QUICK VIEW.
+
+Every product must open its correct detail page.
+
+Do not repeat identical images across unrelated products.
+
+--------------------------------------------------
+SECTION 12 — LAB-GROWN DIAMOND HIGHLIGHT
+--------------------------------------------------
+
+Heading:
+
+"Modern Diamond Innovation"
+
+DESKTOP:
+
+Two-column layout.
+
+LEFT:
+- Heading.
+- Four benefits in 2x2 grid.
+- CTA.
+
+RIGHT:
+Premium diamond photograph.
+
+MOBILE:
+
+First:
+Text and heading.
+
+Then:
+Four horizontal divider benefit rows.
+
+Then:
+Compact dark pill CTA.
+
+Finally:
+Rounded diamond photograph.
+
+FOUR BENEFITS:
+
+1. A modern diamond option.
+2. Designed for individual preferences.
+3. Available across selected styles.
+4. Explore options and compare.
+
+CTA:
+
+"DISCOVER LAB GROWN →"
+
+Do not make unsupported environmental or ethical guarantees.
+
+--------------------------------------------------
+SECTION 13 — BESPOKE ATELIER
+--------------------------------------------------
+
+Heading:
+
+"One of a Kind. Made for You."
+
+Create an interactive enquiry form toggle.
+
+Button states:
+
+"HIDE ENQUIRY FORM"
+
+"SHOW ENQUIRY FORM"
+
+The button must actually hide and show the form.
+
+PROCESS STEPS:
+
+STEP 01
+Personal Consultation
+
+STEP 02
+3D CAD Design
+
+STEP 03
+Handcrafted Creation
+
+STEP 04
+Final Presentation
+
+MOBILE:
+
+Exactly one column.
+
+grid-cols-1.
+
+Compact stacked cards.
+
+DESKTOP:
+
+Exactly two columns.
+
+grid-cols-2.
+
+Create consultation form below the four steps.
+
+Form heading:
+
+"Request a Private Consultation"
+
+FIELDS:
+
+- Full Name
+- Email Address
+- Phone / WhatsApp
+- Jewellery Type
+- Preferred Contact Method
+- Budget Range (Optional)
+- Project Details
+
+MOBILE:
+One-column input layout.
+
+DESKTOP:
+Two-column input layout.
+
+SUBMIT BUTTON:
+
+"START YOUR BESPOKE JOURNEY"
+
+Full-width button is permitted only here.
+
+Keep button height compact, 44px–48px.
+
+FUNCTIONALITY:
+
+- Required field validation.
+- Email validation.
+- Clear error messages.
+- Submission success feedback.
+
+If backend integration is unavailable, clearly indicate demo submission instead of pretending an enquiry was sent.
+
+--------------------------------------------------
+SECTION 14 — BOUTIQUE LOCATION & CONTACT
+--------------------------------------------------
+
+Create a premium boutique contact section.
+
+DESKTOP:
+
+Left:
+Rounded boutique interior photograph.
+
+Right:
+Business information.
+
+MOBILE:
+
+Photograph first.
+
+Contact information below.
+
+DISPLAY:
+
+Address:
+
+Old Baladiya Street 3a, Sector,
+Dubai, United Arab Emirates.
+
+Phone / WhatsApp:
+
++971 50 109 3943
+
+Email:
+Display only when configured.
+
+Opening Hours:
+Display only when configured.
+
+CREATE THREE COMPACT PILL BUTTONS:
+
+1. GET DIRECTIONS
+Dark Espresso.
+
+2. CALL NOW
+Outline Espresso.
+
+3. WHATSAPP
+Green.
+
+FUNCTIONALITY:
+
+Directions:
+Open configured Google Maps URL or a map search for the supplied address.
+
+Call:
+tel:+971501093943
+
+WhatsApp:
+https://wa.me/971501093943
+
+Ensure buttons wrap neatly on narrow mobile screens.
+
+--------------------------------------------------
+SECTION 15 — EDITORIAL JOURNAL / BLOG
+--------------------------------------------------
+
+Heading:
+
+"Stories, Knowledge & Inspiration"
+
+Create 6 article cards.
+
+Each article card must include:
+
+- Thumbnail photograph.
+- Atelier Journal metadata.
+- Reading time.
+- Article title.
+- Two-line excerpt.
+- READ MORE → link.
+
+MOBILE:
+
+Exactly 2 columns.
+
+grid-cols-2.
+
+DESKTOP:
+
+Exactly 3 columns.
+
+grid-cols-3.
+
+Create 2 desktop rows.
+
+Each article must open a working article detail page or reading modal.
+
+Use 6 distinct relevant images.
+
+--------------------------------------------------
+SECTION 16 — DEEP ESPRESSO FOOTER
+--------------------------------------------------
+
+Background:
+
+#2C221E
+
+Text:
+Warm ivory.
+
+Accent:
+Champagne gold.
+
+DESKTOP:
+
+Four-column layout.
+
+Column 1:
+Brand logo, brand summary and social icons.
+
+Column 2:
+COLLECTIONS.
+
+Column 3:
+SERVICE & INFORMATION.
+
+Column 4:
+VISIT US.
+
+MOBILE:
+
+First:
+Brand information and social icons.
+
+Then expandable accordion rows:
+
+1. COLLECTIONS
+2. SERVICE & INFORMATION
+3. VISIT US
+
+Below:
+
+Certification labels:
+GIA
+HRD
+IGI
+
+Only present them as verified affiliations if authorization is confirmed. Otherwise use neutral informational labels or omit them.
+
+Payment note.
+
+Bottom legal links:
+
+- Privacy Policy
+- Terms & Conditions
+- Shipping Policy
+- Returns Policy
+
+Do not invent accepted payment methods or unsupported certification partnerships.
+
+All footer links must work.
+
+--------------------------------------------------
+SECTION 17 — INNER E-COMMERCE VIEWS & FLOATING TOOLS
+--------------------------------------------------
+
+This section is extremely important.
+
+Build complete working inner e-commerce experiences.
+
+A. COLLECTION PAGE
+
+Create a professional collection page containing:
+
+- Breadcrumb navigation.
+- Collection title.
+- Collection description.
+- Product grid.
+- Filter drawer on mobile.
+- Filter sidebar or bar on desktop.
+- Sorting dropdown.
+- Active filter chips.
+- Clear All action.
+
+FILTERS:
+
+- Category.
+- Natural / Lab Grown.
+- Setting.
+- Diamond Shape.
+- Metal.
+- Price Range.
+- Availability.
+
+SORTING:
+
+- Featured.
+- Price Low to High.
+- Price High to Low.
+- Newest, only when dates are available.
+
+MOBILE:
+
+Exactly 2 product columns.
+
+DESKTOP:
+
+Exactly 3 product columns.
+
+Every filter must actually work.
+
+Clicking an active filter chip removes that individual filter.
+
+Clear All resets filters.
+
+Show a useful empty state when no matching products exist.
+
+B. PRODUCT DETAIL PAGE
+
+Create a complete premium product detail page.
+
+Include:
+
+- Product image gallery.
+- Thumbnail navigation.
+- Product name.
+- Price.
+- Product description.
+- Product metadata.
+- Availability.
+- Metal selection.
+- Ring size selection where applicable.
+- Quantity selector.
+
+METAL PILLS:
+
+Show available metals only.
+
+Examples:
+- Platinum.
+- 18K Yellow Gold.
+- 18K White Gold.
+- 18K Rose Gold.
+
+RING SIZE:
+
+Show available ring sizes only.
+
+Provide a 360° VIEW control.
+
+If no actual 360-degree images exist, display a clearly labelled preview/unavailable state.
+
+BUTTONS:
+
+ADD TO CART
+
+BUY NOW
+
+Both must be functional.
+
+ADD TO CART:
+Update cart count and show confirmation.
+
+BUY NOW:
+Open checkout/demo checkout.
+
+SPECIFICATION ACCORDIONS:
+
+Create exactly six expandable specification rows:
+
+1. Diamond Details
+2. Metal & Material
+3. Dimensions & Weight
+4. Craftsmanship
+5. Certification
+6. Shipping & Returns
+
+Populate only verified product data.
+
+If a value is unavailable, display "Not provided" or omit it.
+
+RELATED PRODUCTS:
+
+Heading:
+"You May Also Love"
+
+Display related product cards using the same responsive grid rules.
+
+C. QUICK VIEW MODAL
+
+Clicking QUICK VIEW opens a modal.
+
+Include:
+
+- Product image.
+- Product name.
+- Price.
+- Short description.
+- Metal options where available.
+- Wishlist action.
+- VIEW DETAILS button.
+- ADD TO CART button.
+
+Modal must include:
+
+- Close icon.
+- Escape-key closing.
+- Backdrop-click closing.
+- Keyboard accessibility.
+- Internal scrolling on small mobile screens.
+
+Do not cause horizontal overflow.
+
+D. CART & CHECKOUT
+
+Create a functional shopping cart.
+
+Include:
+
+- Product thumbnail.
+- Product title.
+- Selected metal.
+- Selected size.
+- Quantity.
+- Remove item action.
+- Subtotal.
+- Checkout CTA.
+
+Quantity controls must update totals immediately.
+
+Checkout must include a clear demo state if no payment provider is connected.
+
+Never collect real payment card information in a demo.
+
+Never claim that a payment has been processed without an actual payment integration.
+
+E. WISHLIST
+
+Create a working wishlist page.
+
+Include:
+
+- Saved product cards.
+- Remove wishlist item.
+- Add to cart.
+- Empty wishlist state.
+
+Header wishlist count must update immediately.
+
+Persist wishlist state where available.
+
+F. FLOATING LANGUAGE / CURRENCY SWITCHER
+
+POSITION:
+
+Bottom-left corner.
+
+Create a compact white pill.
+
+Display:
+
+English / AED ↑
+
+Include a small flag icon.
+
+Clicking opens a small upward popover.
+
+OPTIONS:
+
+1. English / AED
+2. العربية / AED
+3. English / GBP
+4. English / USD
+5. English / EUR
+
+The popover must:
+
+- Open above the pill.
+- Stay inside the viewport.
+- Have compact dimensions.
+- Be keyboard accessible.
+- Close after selection.
+
+Currency conversion must use configured exchange rates only.
+
+Never invent exchange rates.
+
+If rates are unavailable, keep AED as the displayed currency and clearly indicate conversion is unavailable.
+
+Arabic selection should support RTL direction wherever translations exist.
+
+G. FLOATING AI CONCIERGE BUTTON
+
+POSITION:
+
+Bottom-right corner.
+
+Place above WhatsApp.
+
+SIZE:
+
+44px–48px circular button.
+
+Background:
+Deep Espresso.
+
+Icon:
+Sparkle.
+
+Clicking opens a compact chat panel.
+
+The chat panel should provide a premium concierge-style interface.
+
+If no AI backend is configured, clearly identify it as a demo interface.
+
+Do not pretend that an AI service is connected.
+
+H. FLOATING WHATSAPP BUTTON
+
+POSITION:
+
+Bottom-right corner, directly below AI Concierge.
+
+SIZE:
+
+44px–48px circular button.
+
+Background:
+WhatsApp Green.
+
+Icon:
+WhatsApp.
+
+Open:
+
+https://wa.me/971501093943
+
+IMPORTANT FLOATING CONTROL RULES:
+
+- Keep both buttons vertically stacked.
+- Maintain a small consistent gap.
+- Never overlap each other.
+- Never cover important text or CTA buttons.
+- Respect mobile safe-area insets.
+- Keep the language switcher at bottom-left.
+- Keep AI Concierge and WhatsApp at bottom-right.
+- Add suitable bottom padding to prevent content obstruction.
+
+==================================================
+5. FUNCTIONALITY REQUIREMENTS
+==================================================
+
+The website must not be a static mockup.
+
+Implement functional:
+
+1. Header navigation.
+2. Mobile navigation drawer.
+3. Expandable menu categories.
+4. Product search.
+5. Natural / Lab Grown selectors.
+6. Style finder.
+7. Category navigation.
+8. Diamond shape navigation.
+9. Collection filters.
+10. Product sorting.
+11. Active filter chips.
+12. Wishlist.
+13. Quick View.
+14. Product detail navigation.
+15. Metal selection.
+16. Ring size selection.
+17. Quantity selection.
+18. Add to Cart.
+19. Buy Now.
+20. Cart drawer.
+21. Checkout demo.
+22. Bespoke enquiry form.
+23. Footer accordions.
+24. Language selector.
+25. Currency selector.
+26. AI Concierge panel.
+27. WhatsApp integration.
+28. Blog article navigation.
+29. Browser navigation where supported.
+
+Use one consistent product data model.
+
+All product information must be shared across:
+
+- Homepage cards.
+- Collection pages.
+- Search.
+- Quick View.
+- Product Detail.
+- Wishlist.
+- Cart.
+- Related Products.
+
+Do not create separate conflicting product records for the same item.
+
+Persist cart and wishlist state where supported.
+
+All controls must perform their advertised action.
+
+No dead buttons.
+
+No fake links.
+
+No broken navigation.
+
+==================================================
+6. PERFORMANCE REQUIREMENTS
+==================================================
+
+The website must be lightweight and fast.
+
+Important:
+
+- Mobile-first development.
+- Avoid unnecessary JavaScript libraries.
+- Avoid heavy animation frameworks.
+- Avoid unnecessary 3D effects.
+- Avoid excessive blur effects.
+- Avoid autoplay background video.
+- Optimize image loading.
+- Lazy-load images below the fold.
+- Use CSS transitions.
+- Use transform and opacity for animations.
+- Avoid unnecessary re-rendering.
+- Maintain smooth scrolling.
+- Prevent layout shifts.
+- Avoid freezing or hanging on Android devices.
+
+Use clean, reusable components.
+
+Maintain a consistent design system.
+
+==================================================
+7. MOBILE RESPONSIVENESS — CRITICAL
+==================================================
+
+Test the website at:
+
+360px
+375px
+390px
+412px
+430px
+
+At every width:
+
+- No horizontal scrolling.
+- No overlapping buttons.
+- No oversized CTAs.
+- No distorted product cards.
+- No stretched images.
+- No broken navigation.
+- No clipped headings.
+- No overflowing prices.
+- No oversized icons.
+- No overlapping floating controls.
+
+STRICT MOBILE GRID CHECKLIST:
+
+Style Finder:
+4 columns.
+
+Categories:
+2 columns.
+
+Diamond Shapes:
+4 columns.
+
+Ready-to-Ship Products:
+2 columns.
+
+Full Catalog:
+2 columns.
+
+Journal:
+2 columns.
+
+Bespoke Steps:
+1 column.
+
+Collection Products:
+2 columns.
+
+Related Products:
+2 columns.
+
+NEVER change these grid counts.
+
+==================================================
+8. DESKTOP RESPONSIVENESS — CRITICAL
+==================================================
+
+Test at:
+
+1024px
+1280px
+1440px
+
+STRICT DESKTOP GRID CHECKLIST:
+
+Style Finder:
+7 columns.
+
+Categories:
+4 columns.
+
+Diamond Shapes:
+9 columns.
+
+Ready-to-Ship Products:
+3 columns.
+
+Full Catalog:
+3 columns.
+
+Journal:
+3 columns.
+
+Bespoke Steps:
+2 columns.
+
+Collection Products:
+3 columns.
+
+Related Products:
+3 columns.
+
+Maintain consistent card widths, spacing, alignment, and image proportions.
+
+==================================================
+9. FINAL QUALITY ASSURANCE
+==================================================
+
+Before considering the website complete, perform these checks:
+
+CHECK 1:
+All 17 sections must appear in the exact specified order.
+
+CHECK 2:
+No section may be missing.
+
+CHECK 3:
+No extra section may interrupt the required sequence.
+
+CHECK 4:
+All mobile grid column counts must match exactly.
+
+CHECK 5:
+All desktop grid column counts must match exactly.
+
+CHECK 6:
+All standard buttons must maintain compact 44px–48px proportions.
+
+CHECK 7:
+No oversized mobile buttons.
+
+CHECK 8:
+No distorted cards or images.
+
+CHECK 9:
+No horizontal overflow at any tested viewport.
+
+CHECK 10:
+All navigation and menu interactions work.
+
+CHECK 11:
+All filters and sorting work.
+
+CHECK 12:
+All product cards open the correct products.
+
+CHECK 13:
+Quick View works independently of product navigation.
+
+CHECK 14:
+Wishlist and cart work correctly.
+
+CHECK 15:
+All form validations work.
+
+CHECK 16:
+Floating controls remain in their correct positions.
+
+CHECK 17:
+No unnecessary loading, freezing, or lag.
+
+CHECK 18:
+No avoidable runtime or console errors.
+
+CHECK 19:
+Desktop and mobile layouts must both be visually polished.
+
+CHECK 20:
+All buttons, links, selectors, popovers, modals, and accordions must be tested.
+
+==================================================
+10. FINAL BUILD INSTRUCTIONS
+==================================================
+
+IMPORTANT: DO NOT STOP AFTER CREATING THE HOMEPAGE.
+
+Build the complete website with all 17 sections and every required inner e-commerce view.
+
+Do not simplify the requested design.
+
+Do not change the exact mobile or desktop grid counts.
+
+Do not change the button dimensions.
+
+Do not replace two-column mobile layouts with single-column layouts.
+
+Do not make product cards excessively large.
+
+Do not distort the images.
+
+Do not rearrange the section sequence.
+
+Do not create decorative controls that do nothing.
+
+Do not sacrifice responsive correctness for animation.
+
+PRIORITY ORDER:
+
+1. All 17 sections in exact sequence.
+2. Exact mobile and desktop grid counts.
+3. Exact button dimensions and proportions.
+4. Correct card dimensions and image ratios.
+5. Fully working navigation and e-commerce interactions.
+6. Excellent mobile performance.
+7. Accessibility and usability.
+8. Premium animations and visual details.
+
+FINAL EXPECTATION:
+
+Deliver a complete, elegant, premium luxury fine jewellery and diamond e-commerce website for RichieGold&Diamonds.
+
+The finished website must look like a professionally designed international jewellery brand.
+
+Most importantly, the mobile layout must remain accurate, compact, balanced, and consistent.
+
+Follow every instruction above carefully.
+
+DO NOT IGNORE ANY SECTION OR RESPONSIVE RULE.
+
+BUILD THE COMPLETE WEBSITE NOW.
